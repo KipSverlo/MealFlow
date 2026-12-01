@@ -1,0 +1,38 @@
+[
+  {
+    "offerId": "79341",
+    "productId": "72",
+    "name": "Яблоки Ред Чиф",
+    "price": 119.99,
+    "regularPrice": 139.99,
+    "pack": 1000,
+    "bulk": true,
+    "unit": "г",
+    "store": "Перекрёсток",
+    "region": "Москва, Южное Бутово",
+    "address": "Москва, улица Адмирала Лазарева, 52",
+    "kind": "branch",
+    "updatedAt": "2026-12-01",
+    "source": "https://www.perekrestok.ru/shops/shop/683",
+    "available": true,
+    "conditions": "Цена опубликована в разделе «Акции в этом магазине». Срок и кассовые условия не указаны."
+  },
+  {
+    "offerId": "4428252",
+    "productId": "80",
+    "name": "Киви Голд спелое, 500 г",
+    "price": 299.99,
+    "regularPrice": 359.99,
+    "pack": 500,
+    "bulk": false,
+    "unit": "г",
+    "store": "Перекрёсток",
+    "region": "Москва, Южное Бутово",
+    "address": "Москва, улица Адмирала Лазарева, 52",
+    "kind": "branch",
+    "updatedAt": "2026-12-01",
+    "source": "https://www.perekrestok.ru/shops/shop/683",
+    "available": true,
+    "conditions": "Цена опубликована в разделе «Акции в этом магазине». Срок и кассовые условия не указаны."
+  }
+]
